@@ -8,7 +8,7 @@ MYMODCFG(local.cjlegendaroubo, CJLegendaRoubo, 1.0, user)
 
 // 0 = legenda embaixo (precisa de "Legendas" ON no menu do jogo)
 // 1 = caixa de texto do jogo (aparece sempre)
-#define MODO_AVISO 0
+#define MODO_AVISO 1
 
 typedef void  (*AddMsgQ_t)(const char*, uint16_t*, uint32_t, uint16_t, bool);
 typedef void  (*Help_t)(const char*, uint16_t*, bool, bool, bool, unsigned);
